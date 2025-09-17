@@ -1,0 +1,4 @@
+models/*.pth
+models/*.pt
+models/*.ckpt
+models/*.bin
